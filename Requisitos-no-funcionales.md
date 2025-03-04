@@ -1,1 +1,10 @@
-dd
+1.	Escalabilidad
+2.	Seguridad
+3.	Rendimiento
+4.	Compatibilidad
+5.	Accesibilidad
+6.	Privacidad
+7.	Mantenibilidad
+8.	Disponibilidad
+9.	Fiabilidad
+10.	Usabilidad
