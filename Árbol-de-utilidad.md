@@ -1,1 +1,2 @@
-![Imagen de WhatsApp 2025-03-03 a las 20 27 14_f76bcc7e](https://github.com/user-attachments/assets/604863c2-2756-4265-931d-56b34cd45b46)
+
+![Arbol-de-utilidad](https://github.com/user-attachments/assets/ec7dcd00-51a8-49da-8f3f-e0b2b890cfcb)
