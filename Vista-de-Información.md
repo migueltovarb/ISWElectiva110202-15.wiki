@@ -1,5 +1,4 @@
 Diagrama de Clases:
 
-![Diagrama de clases drawio](https://github.com/user-attachments/assets/af836fe7-be5d-49e8-bcfb-6ac2c100b6b5)
-
+![diagrama de despliegue 20 drawio](https://github.com/user-attachments/assets/4234def1-4e86-4181-914c-a3cd83ac7356)
 
