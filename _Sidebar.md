@@ -1,7 +1,7 @@
 # 📚 Documentación del Proyecto
 
 ## 📌 1. Requisitos
-- 📋 [Historias de Usuario y Wireframes](historias-usuario-wireframes.md)
+- 📋 [Historias de Usuario](historias-usuario-wireframes.md)
 - 🧭 [User Story Mapping](User-StoryMap.md)
 - 📦 [Requisitos Funcionales](Requisitos-funcionales.md)
 - 🧱 [Requisitos No Funcionales](Requisitos-no-funcionales.md)
@@ -25,13 +25,16 @@
   - 🧩 [Vista Funcional](Vista-Funcional.md)
 
 ---
+## 🎥 4. Evidencias en Video
+- 📹 [Video de Weeklies](video-weeklies.md)
+- 📦 [Videos de Reviews](videos-reviews.md)
+- 🪞 [Videos de Retrospectiva](videos-retrospectiva.md)
 
-## 🔄 4. Gestión del Proyecto
-- 📌 [Tablero Kanban Actualizado](tablero-kanban.md)
+
 
 ---
 
-## 🎥 5. Evidencias en Video
+## 🎥 4. Evidencias en Video
 - 📹 [Video de Weeklies](video-weeklies.md)
 - 📦 [Videos de Reviews](videos-reviews.md)
 - 🪞 [Videos de Retrospectiva](videos-retrospectiva.md)
