@@ -30,11 +30,5 @@
 - 📦 [Videos de Reviews](videos-reviews.md)
 - 🪞 [Videos de Retrospectiva](videos-retrospectiva.md)
 
-
-
 ---
 
-## 🎥 4. Evidencias en Video
-- 📹 [Video de Weeklies](video-weeklies.md)
-- 📦 [Videos de Reviews](videos-reviews.md)
-- 🪞 [Videos de Retrospectiva](videos-retrospectiva.md)
