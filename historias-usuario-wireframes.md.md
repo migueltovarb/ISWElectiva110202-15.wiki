@@ -9,14 +9,12 @@
 [HU007](https://github.com/migueltovarb/ISWElectiva110202-15/issues/8)|Generacion de informes
 [HU008](https://github.com/migueltovarb/ISWElectiva110202-15/issues/9)|Control de aforo
 [HU009](https://github.com/migueltovarb/ISWElectiva110202-15/issues/10)|Gestion de estacionamiento
-[HU0010](https://github.com/migueltovarb/ISWElectiva110202-15/issues/11)|Control de rondas de vigilancia 
-[HU0011](https://github.com/migueltovarb/ISWElectiva110202-15/issues/12)|Sistema de notificaciones 
-[HU0012](https://github.com/migueltovarb/ISWElectiva110202-15/issues/13)|Integracion con Videovigilancia
-[HU0013](https://github.com/migueltovarb/ISWElectiva110202-15/issues/14)|Administracion de de roles y permisos
-[HU0014](https://github.com/migueltovarb/ISWElectiva110202-15/issues/15)|Integracion con alarmas
-[HU0015](https://github.com/migueltovarb/ISWElectiva110202-15/issues/16)|Respaldo y recuperación de datos
-[HU0016](https://github.com/migueltovarb/ISWElectiva110202-15/issues/17)|Gestion de proveedores
-[HU0017](https://github.com/migueltovarb/ISWElectiva110202-15/issues/18)|Monitoreo del estado del sistema
-[HU0018](https://github.com/migueltovarb/ISWElectiva110202-15/issues/19)|Registro de horario y asistencia 
-[HU0019](https://github.com/migueltovarb/ISWElectiva110202-15/issues/20)|Gestion de emergencia
-[HU0020](https://github.com/migueltovarb/ISWElectiva110202-15/issues/21)|Control de accesos temporales 
+[HU0010](https://github.com/migueltovarb/ISWElectiva110202-15/issues/12)|Sistema de notificaciones 
+[HU0011](https://github.com/migueltovarb/ISWElectiva110202-15/issues/13)|Integracion con Videovigilancia
+[HU0012](https://github.com/migueltovarb/ISWElectiva110202-15/issues/14)|Administracion de de roles y permisos
+[HU0013](https://github.com/migueltovarb/ISWElectiva110202-15/issues/15)|Integracion con alarmas
+[HU0014](https://github.com/migueltovarb/ISWElectiva110202-15/issues/17)|Gestion de proveedores
+[HU0015](https://github.com/migueltovarb/ISWElectiva110202-15/issues/18)|Monitoreo del estado del sistema
+[HU0016](https://github.com/migueltovarb/ISWElectiva110202-15/issues/19)|Registro de horario y asistencia 
+[HU0017](https://github.com/migueltovarb/ISWElectiva110202-15/issues/20)|Gestion de emergencia
+[HU0018](https://github.com/migueltovarb/ISWElectiva110202-15/issues/21)|Control de accesos temporales 
