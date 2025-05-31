@@ -14,7 +14,6 @@
 [HU0012](https://github.com/migueltovarb/ISWElectiva110202-15/issues/13)|Integracion con Videovigilancia
 [HU0013](https://github.com/migueltovarb/ISWElectiva110202-15/issues/14)|Administracion de de roles y permisos
 [HU0014](https://github.com/migueltovarb/ISWElectiva110202-15/issues/15)|Integracion con alarmas
-[HU0015](https://github.com/migueltovarb/ISWElectiva110202-15/issues/16)|Respaldo y recuperación de datos
 [HU0016](https://github.com/migueltovarb/ISWElectiva110202-15/issues/17)|Gestion de proveedores
 [HU0017](https://github.com/migueltovarb/ISWElectiva110202-15/issues/18)|Monitoreo del estado del sistema
 [HU0018](https://github.com/migueltovarb/ISWElectiva110202-15/issues/19)|Registro de horario y asistencia 
