@@ -1,1 +1,6 @@
-https://youtu.be/zrA3QyzrIrc?si=woeyLErpYGuJwYYJ
+| Weeklies         | Enlace                                                                                           |
+|------------------|--------------------------------------------------------------------------------------------------|
+| Primer Weeklies  | [Ver grabación](https://youtu.be/zrA3QyzrIrc?si=woeyLErpYGuJwYYJ)                                |
+| Segundo Weeklies | [Ver grabación](https://campusuccedu.sharepoint.com/sites/Arrechas/Shared%20Documents/General/Recordings/Reuni%C3%B3n%20en%20_General_-20250530_223022-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |
+| Tercer Weeklies  | [Ver grabación](https://campusuccedu.sharepoint.com/sites/Arrechas/Shared%20Documents/General/Recordings/Reuni%C3%B3n%20en%20_General_-20250530_223426-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |
+| Cuarto Weeklies  | [Ver grabación](https://campusuccedu.sharepoint.com/sites/Arrechas/Shared%20Documents/General/Recordings/Reuni%C3%B3n%20en%20General-20250527_180733-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |
