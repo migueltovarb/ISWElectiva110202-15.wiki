@@ -1,1 +1,6 @@
-s
+| Sprint          | Enlace                                                                                           |
+|----------------|--------------------------------------------------------------------------------------------------|
+| Primer Sprint   | [Ver grabación](https://campusuccedu.sharepoint.com/sites/Arrechas/Shared%20Documents/General/Recordings/Reuni%C3%B3n%20en%20General-20250527_173942-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |
+| Segundo Sprint  | [Ver grabación](https://campusuccedu.sharepoint.com/sites/Arrechas/Shared%20Documents/General/Recordings/Reuni%C3%B3n%20en%20General-20250527_174200-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |
+| Tercer Sprint   | [Ver grabación](https://campusuccedu.sharepoint.com/sites/Arrechas/Shared%20Documents/General/Recordings/Reuni%C3%B3n%20en%20_General_-20250530_222008-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |
+| Cuarto Sprint   | [Ver grabación](https://campusuccedu.sharepoint.com/sites/Arrechas/Shared%20Documents/General/Recordings/Reuni%C3%B3n%20en%20_General_-20250530_222344-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |
